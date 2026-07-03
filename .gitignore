@@ -1,0 +1,6 @@
+"# embedded-explainer"  
+"__pycache__/"  
+"*.pyc"  
+".env"  
+"dist/"  
+"*.egg-info/"  

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "embedded-explainer"
+version = "0.1.0"
+description = "Explain embedded C code in plain English — understands STM32 HAL, interrupts, DMA, and memory-mapped peripherals"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.34.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+embedded-explainer = "embedded_explainer.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/aulsz/embedded-explainer"
+Repository = "https://github.com/aulsz/embedded-explainer"
+
+[tool.hatch.build.targets.wheel]
+packages = ["embedded_explainer"]
